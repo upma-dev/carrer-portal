@@ -1,0 +1,6 @@
+{
+  "name": "India 360 Jobs",
+  "description": "Government Jobs & Career Portal Website with Resume Builder, PDF Study Materials, Affiliate products, AI Assistant, and Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
